@@ -87,8 +87,8 @@ rm -rf /opt/geant4-$VERSION-build
 
 rm -rf /opt/geant4-$VERSION
 
-* For some Geant4 version, there seems to be a bug which prevents Geant4 from finding its own datasets (there will be a compaint during execution about enviromental variables).
-   * To fix this problem, open the file (modify the path according to the version) /opt/geant4-11.1.1-install/bin/geant4.sh and uncomment all the lines with the enviromental variables for the datasets, for example "export G4NEUTRONHPDATA=$GEANT4_DATA_DIR/G4NDL4.7".
+* For some Geant4 version, there seems to be a bug which prevents Geant4 from finding its own datasets (there will be a compaint during execution about environmental variables).
+   * To fix this problem, open the file (modify the path according to the version) /opt/geant4-11.1.1-install/bin/geant4.sh and uncomment all the lines with the environmental variables for the datasets, for example "export G4NEUTRONHPDATA=$GEANT4_DATA_DIR/G4NDL4.7".
 
 ---
 ### THE NEXT INSTRUCTIONS TO BE EXECUTED NOT WITH SUPERUSER!!!
@@ -97,7 +97,7 @@ Start a new terminal
 
 ### QtCreator
 
-Download online Install qtcreator: see https://www.qt.io/download
+Download online Installer for QtCreator: see https://www.qt.io/download
 
 * go to open source section, 
 * then download "Qt online installer",
@@ -145,4 +145,4 @@ sudo update-locale LC_NUMERIC="en_GB.UTF-8"
 * Start a new terminal and type qt to start QtCreator (only in this way the environmental variables will be configured properly!)
 * Click "Open project..." and select meta.pro file in the ANTS3 source directory (ANTS3bundle/ants3bundle/meta.pro)
 * Click "Configure project" button
-* To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCeator window
+* To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCreator window
