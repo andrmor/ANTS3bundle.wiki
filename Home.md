@@ -4,8 +4,9 @@ The wiki is under development!
 
 ----
 
- * [Installation on Ubuntu22.04 Mate](Install_Ubuntu22.04)
  * [Installation on Ubuntu24.04 Mate](Install_Ubuntu24.04)
+ * [Outdated: Installation on Ubuntu22.04 Mate](Install_Ubuntu22.04)
+
 
 ----
 
