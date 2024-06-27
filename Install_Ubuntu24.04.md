@@ -10,7 +10,7 @@ If you plan to set up a virtual machine, give it at least 50 Gb of disc space!
 
 It is recommended to set up your keyboard according to your true location (e.g. Portuguese), but set your location as UK (e.g. London), otherwise you will have to configure decimal separator to "." yourself!
 
-### General
+### General libraries and updates
 
 sudo su      # and enter your password
 
@@ -34,19 +34,44 @@ apt -y install python3-dev
 
 apt -y install libxerces-c-dev freeglut3-dev libmotif-dev tk-dev libxpm-dev libxmu-dev libxi-dev
 
+### Qt
+
+It is recommended to install not from the superuser: start a new terminal for Qt installation!
+
+Download online installer: go to https://www.qt.io/download and select "Community user" version (do not go for free trial version!)
+
+* Allow execution for the downloaded online installer (there is a checkbox in the file context menu accessible using right mouse button)
+* Start it
+* You will have to create an account to use the installer
+* Select "Custom installation"
+    * QtCreator and the tools will be automatically selected, you only need to selected the Qt version
+    * For example, in Qt 6.7.2, you have to select:
+      * Desktop gcc 64-bit
+      * Additional libraries / QWebSockets
+      * Additional libraries / QWebEngine
+      * Uncheck "Qt Design Studio", it is not needed
+    * Optional step, needed only if you also plan to use ants2 or Geant4's Qt-based GUI
+      * Install the following:
+        * Qt 5.15.2 (it can be found if you active "Archive" checkbox and click "Filter")
+           * Desktop gcc 64-bit
+           * Qt Script
+
+
 ### CERN ROOT
 
 * Check for the newest version numbers at https://root.cern/ and modify the line below
 
-export VERSION=6.28.04
+export VERSION=6.32.02
 
-export ROOTTGZ=root_v$VERSION.Linux-ubuntu22-x86_64-gcc11.3.tar.gz
+export ROOTTGZ=root_v$VERSION.Linux-ubuntu24.04-x86_64-gcc13.2.tar.gz
 
 wget https://root.cern.ch/download/$ROOTTGZ
 
 mkdir /opt/root$VERSION
 
 tar -xzf $ROOTTGZ -C /opt/root$VERSION
+
+chmod +x /opt/root$VERSION/root/bin/thisroot.sh
 
 rm $ROOTTGZ
 
