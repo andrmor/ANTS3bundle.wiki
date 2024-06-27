@@ -126,31 +126,29 @@ rm -rf /opt/geant4-$VERSION
 * git clone https://github.com/andrmor/ANTS3bundle
    * for dev version, use:
      * git clone --branch dev https://github.com/andrmor/ANTS3bundle
- 
-### Decimal separator
-
-* Confirm that your system is using "." as the decimal separator. If not, use the following command and then restart Ubuntu:
-
-sudo update-locale LC_NUMERIC="en_GB.UTF-8"
 
 ### Setting up the environment
 
+* If you have used Portugal as the location, you have to change the decimal separator to ".". The simplest way to accomplish it is 
+    sudo update-locale LC_NUMERIC="en_GB.UTF-8"
 * If still not done so, exit the sudo mode or start a new terminal
-* Open .bashrc file in the home directory (it is invisible by default)
-* Adjuct the paths according to the root and geant4 versions in the following lines!
-   * export /opt/root63006/bin/thisroot.sh
-   * export /opt/geant4-11.1.1-install/bin/geant4.sh
-* Adjust the path for the alias to start the QtCreator
+* With a text editor open .bashrc file located in the home directory (it is invisible by default, use menu to enable showing hidden files) and scroll to the end of the file
+* Add the following two lines after adjusting the paths according to the root and geant4 versions:
+   * . /opt/root63006/root/bin/thisroot.sh
+   * . /opt/geant4-11.2.2-install/bin/geant4.sh
+* Add alias to start the QtCreator (adjust the path!)
    * alias qt="/pathToQt/Qt/Tools/QtCreator/bin/qtcreator"
-* Add the following two lines (seems to be optional now):
+* Add the following two lines:
    * export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:/usr/local/lib
    * export PATH=\$PATH:/usr/include
-* Only if you also installed Qt5 (not needed for Qt6!), adjust the path for the Qt directory and run:
+* Only if you also installed Qt5 add the following line after adjusting the path for the Qt directory:
    export LD_LIBRARY_PATH=/pathToQt/Qt/5.15.2/gcc_64/lib:\$LD_LIBRARY_PATH
+* Save changes and close the file editor
 
 ### Next steps
 
-* Start a new terminal and type qt to start QtCreator (only in this way the environmental variables will be configured properly!)
+* Open a new terminal (important!) and type qt to start QtCreator
+   * only in this way the environmental variables will be configured properly
 * Click "Open project..." and select meta.pro file in the ANTS3 source directory (ANTS3bundle/ants3bundle/meta.pro)
 * Click "Configure project" button
-* To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCeator window
+* To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCreator window
