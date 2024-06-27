@@ -61,6 +61,8 @@ Download online installer: go to https://www.qt.io/download and select "Communit
 
 ### CERN ROOT
 
+sudo su
+
 * Check for the newest version numbers at https://root.cern/ and modify the line below
 
 export VERSION=6.32.02
@@ -115,36 +117,15 @@ rm -rf /opt/geant4-$VERSION-build
 rm -rf /opt/geant4-$VERSION
 
 * For some Geant4 version, there seems to be a bug which prevents Geant4 from finding its own datasets (there will be a complaint during execution about environmental variables).
-   * To fix this problem, open the file /opt/geant4-11.2.2-install/bin/geant4.sh (modify the path according to the version) and uncomment all the lines with the environmental variables for the datasets, for example "export G4NEUTRONHPDATA=$GEANT4_DATA_DIR/G4NDL4.7".
-
----
-### THE NEXT INSTRUCTIONS TO BE EXECUTED NOT WITH SUPERUSER!!!
----
-Start a new terminal
-
-### QtCreator
-
-Download online Install qtcreator: see https://www.qt.io/download
-
-* go to open source section, 
-* then download "Qt online installer",
-* allow execution for the downloaded file (checkbox on the file context menu using th right mouse click) and start it
-* you will have to create an account to use the installer
-* Go for "Custom installation"
-    * QtCreator and the tools will be automatically selected, you only need to selected the Qt version
-    * For example, in Qt 6.5.1, you have to select:
-      * Desktop gcc 64-bit
-      * Additional libraries / QWebSockets
-      * Additional libraries / QWebEngine
-    * Normally skip the following part, but if you also plan to use ants2 or Geant4's Qt-based GUI, install the following:
-        * Qt 5.15.2
-           * Desktop gcc 64-bit
-           * Qt Script
+   * To fix this problem, open the file /opt/geant4-11.2.2-install/bin/geant4.sh (modify the path according to the version) and uncomment all the lines with the environmental variables for the datasets, for example 
+      * export G4NEUTRONHPDATA=$GEANT4_DATA_DIR/G4NDL4.7
 
 ### ANTS3 source code
+
 * Create a directory for ants3 and open a terminal inside
 * git clone https://github.com/andrmor/ANTS3bundle
-   * for dev version, use: git clone --branch dev https://github.com/andrmor/ANTS3bundle
+   * for dev version, use:
+     * git clone --branch dev https://github.com/andrmor/ANTS3bundle
  
 ### Decimal separator
 
