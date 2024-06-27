@@ -4,7 +4,7 @@
 
 ---
 
-# Installation instructions for ants3 on Ubuntu 24.04 Mate
+# Installation of ants3 on Ubuntu 24.04 Mate
 
 If you plan to set up a virtual machine, give it at least 50 Gb of disc space!
 
@@ -12,7 +12,10 @@ It is recommended to set up your keyboard according to your true location (e.g. 
 
 ### General libraries and updates
 
-sudo su      # and enter your password
+Copy and run the following commands line by line:
+
+sudo su    
+   * Enter your password
 
 apt -y update && apt -y upgrade
 
@@ -36,26 +39,25 @@ apt -y install libxerces-c-dev freeglut3-dev libmotif-dev tk-dev libxpm-dev libx
 
 ### Qt
 
-It is recommended to install not from the superuser: start a new terminal for Qt installation!
+It is recommended to install not as a superuser: start a new terminal for Qt installation!
 
 Download online installer: go to https://www.qt.io/download and select "Community user" version (do not go for free trial version!)
 
-* Allow execution for the downloaded online installer (there is a checkbox in the file context menu accessible using right mouse button)
+* Allow execution for the downloaded file (there is a checkbox in the file context menu accessible by right mouse button click)
 * Start it
 * You will have to create an account to use the installer
 * Select "Custom installation"
     * QtCreator and the tools will be automatically selected, you only need to selected the Qt version
-    * For example, in Qt 6.7.2, you have to select:
+    * For example, in Qt 6.7.2, you have to select only:
       * Desktop gcc 64-bit
       * Additional libraries / QWebSockets
       * Additional libraries / QWebEngine
-      * Uncheck "Qt Design Studio", it is not needed
+      * Uncheck "Qt Design Studio" (one of the top level menus), it is not needed
     * Optional step, needed only if you also plan to use ants2 or Geant4's Qt-based GUI
       * Install the following:
         * Qt 5.15.2 (it can be found if you active "Archive" checkbox and click "Filter")
            * Desktop gcc 64-bit
            * Qt Script
-
 
 ### CERN ROOT
 
