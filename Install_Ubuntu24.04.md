@@ -1,8 +1,8 @@
 # Latest tested software versions
 
+* 21 October 2024 --> Ubuntu 24.04 Mate, Qt 6.8.0, CERN ROOT 6.32.04, Geant4 11.2.2
 * 27 June 2024 --> Ubuntu 24.04 Mate, Qt 6.6.3, Root 6.32.02 and Geant4 11.2.2
-    * Do not use Qt version 6.7, there is a feature in Python interface disabling normal use of the scripting
-
+ 
 ---
 
 # Installation of ants3 on Ubuntu 24.04 Mate
