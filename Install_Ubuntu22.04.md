@@ -107,8 +107,14 @@ Download online Installer for QtCreator: see https://www.qt.io/download
     * QtCreator and the tools will be automatically selected, you only need to selected the Qt version
     * For example, in Qt 6.5.1, you have to select:
       * Desktop gcc 64-bit
-      * Additional libraries / QWebSockets
-      * Additional libraries / QWebEngine
+      * Install additional libraries
+          * For Qt version > 6.8
+              * Additional libraries / Qt WebSockets
+              * Additional libraries / Qt Positioning 
+              * Extensions / Qt WebChannel (select the corresponding Qt version, only "Desktop" is needed)
+          * For Qt version < 6.8
+              * Additional libraries / QWebSockets
+              * Additional libraries / QWebEngine
     * Normally skip the following part, but if you also plan to use ants2 or Geant4's Qt-based GUI, install the following:
         * Qt 5.15.2
            * Desktop gcc 64-bit
