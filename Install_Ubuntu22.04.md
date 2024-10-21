@@ -1,5 +1,6 @@
-# Tested software versions
+# Recently tested software versions
 
+* 21 October 2024 --> Ubuntu 22.04 Mate, Qt 6.7.2, Root 6.32.02 and Geant4 11.2.1
 * 18 June 2024 --> Ubuntu 22.04 Mate, Qt 6.7.1, Root 6.32.02 and Geant4 11.2.1
 
 ---
