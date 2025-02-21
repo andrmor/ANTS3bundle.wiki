@@ -56,6 +56,7 @@ Download online installer: go to https://www.qt.io/download and select "Communit
           * Qt Positioning 
           * Qt WebChannel
           * Qt WebSockets
+
     * Open the top-level sub-menu "Extensions"
           * Open "Qt WebEngine"
           * Select the appropriate Qt version
