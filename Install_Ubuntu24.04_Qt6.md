@@ -104,9 +104,10 @@ cd /opt/geant4-$VERSION-build
 
 cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT_QT6=ON -DCMAKE_PREFIX_PATH=/pathToQt/Qt/6.8.0/gcc_64/lib/cmake -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
 
-make -j8           
-   * Note that the number 8 in the line above is the number of cores used during compilation, modify considering your CPU
+* Modify the number in the line below to select the number of cores used during compilation:
 
+make -j8           
+ 
 make install
 
 rm -rf /opt/geant4-$VERSION-build
