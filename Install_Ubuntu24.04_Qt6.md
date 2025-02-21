@@ -62,7 +62,7 @@ Download online installer: go to https://www.qt.io/download and select "Communit
       * Select the appropriate Qt version
       * Select "Desktop"
     * Unselect "Qt Design Studio" (one of the top level menus), it is not needed
-    * QtCreator and the tools will be automatically selected
+    * QtCreator and the compilation tools will be automatically selected
 
 ### CERN ROOT
 
@@ -88,7 +88,7 @@ rm $ROOTTGZ
 
 * Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below
 
-export VERSION=11.2.2
+export VERSION=11.3.0
 
 wget https://github.com/Geant4/geant4/archive/v$VERSION.tar.gz
 
@@ -100,17 +100,9 @@ mkdir /opt/geant4-$VERSION-build
 
 cd /opt/geant4-$VERSION-build
 
-#### Geant4 without Qt visualisation support (if you do not plan to run Geant4 standalone, see Qt section above)
-
-cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT=OFF -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
-
-#### Geant4 with Qt visualisation support (in July 2024 still requres Qt5, see Qt section above)
-
 * Modify the path to Qt ("pathToQt" in the line below)
 
-cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT=ON -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_PREFIX_PATH=/pathToQt/Qt/5.15.2/gcc_64/lib/cmake -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
-
-#### The next steps are the same for both options
+cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT_QT6=ON -DCMAKE_PREFIX_PATH=/pathToQt/Qt/6.8.0/gcc_64/lib/cmake -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
 
 make -j8           
    * Note that the number 8 in the line above is the number of cores used during compilation, modify considering your CPU
@@ -121,8 +113,8 @@ rm -rf /opt/geant4-$VERSION-build
 
 rm -rf /opt/geant4-$VERSION
 
-* For some Geant4 version, there seems to be a bug which prevents Geant4 from finding its own datasets (there will be a complaint during execution about environmental variables).
-   * To fix this problem, open the file /opt/geant4-11.2.2-install/bin/geant4.sh (modify the path according to the version) and uncomment all the lines with the environmental variables for the datasets, for example 
+* For some older Geant4 version, there seems to be a bug which prevents Geant4 from finding its own datasets (there will be a complaint during execution about environmental variables).
+   * To fix this problem, open the file /opt/geant4-***-install/bin/geant4.sh (modify the path according to the version) and uncomment all the lines with the environmental variables for the datasets, for example 
       * export G4NEUTRONHPDATA=$GEANT4_DATA_DIR/G4NDL4.7
 
 ### ANTS3 source code
