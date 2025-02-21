@@ -58,9 +58,9 @@ Download online installer: go to https://www.qt.io/download and select "Communit
           * Qt WebSockets
 
     * Open the top-level sub-menu "Extensions"
-          * Open "Qt WebEngine"
-          * Select the appropriate Qt version
-          * Select "Desktop"
+      * Open "Qt WebEngine"
+      * Select the appropriate Qt version
+      * Select "Desktop"
     * Unselect "Qt Design Studio" (one of the top level menus), it is not needed
     * QtCreator and the tools will be automatically selected
 
