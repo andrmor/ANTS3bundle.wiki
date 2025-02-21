@@ -1,5 +1,6 @@
 # Latest tested software versions
 
+* 21 February 2025 --> Ubuntu 24.04 Mate, Qt 6.8.0, CERN ROOT 6.32.06, Geant4 11.3.0
 * 21 October 2024 --> Ubuntu 24.04 Mate, Qt 6.8.0, CERN ROOT 6.32.04, Geant4 11.2.2
 * 27 June 2024 --> Ubuntu 24.04 Mate, Qt 6.6.3, Root 6.32.02 and Geant4 11.2.2
  
@@ -47,24 +48,20 @@ Download online installer: go to https://www.qt.io/download and select "Communit
 * Allow execution for the downloaded file (there is a checkbox in the file context menu accessible by right mouse button click)
 * Start it
 * You will have to create an account to use the installer
-* Select "Custom installation"
-    * QtCreator and the tools will be automatically selected, you only need to selected the Qt version
-    * For example, in Qt 6.6.3, you have to select only:
-      * Desktop gcc 64-bit
-      * Install additional libraries
-          * For Qt version > 6.8
-              * Additional libraries / Qt WebSockets
-              * Additional libraries / Qt Positioning 
-              * Extensions / Qt WebChannel (select the corresponding Qt version, only "Desktop" is needed)
-          * For Qt version < 6.8
-              * Additional libraries / QWebSockets
-              * Additional libraries / QWebEngine
-      * Uncheck "Qt Design Studio" (one of the top level menus), it is not needed
-    * Optional step, needed only if you also plan to use ants2 or Geant4's Qt-based GUI (in October 2024 Geant4's GUI still requires Qt5)
-      * Install the following:
-        * Qt 5.15.2 (it can be found if you active "Archive" checkbox and click "Filter")
-           * Desktop gcc 64-bit
-           * Qt Script
+* Select "Custom installation" (or "Add or remove components" if already installed)
+    * Select "Qt" sub-menu
+    * Select only the required components:
+      * Desktop
+      * Additional libraries:
+          * Qt Positioning 
+          * Qt WebChannel
+          * Qt WebSockets
+    * Open the top-level sub-menu "Extensions"
+          * Open "Qt WebEngine"
+          * Select the appropriate Qt version
+          * Select "Desktop"
+    * Unselect "Qt Design Studio" (one of the top level menus), it is not needed
+    * QtCreator and the tools will be automatically selected
 
 ### CERN ROOT
 
