@@ -133,20 +133,18 @@ rm -rf /opt/geant4-$VERSION
 * With a text editor open .bashrc file located in the home directory (it is invisible by default, use menu to enable showing hidden files) and scroll to the end of the file
 * Add the following two lines after adjusting the paths according to the root and geant4 versions:
    * . /opt/root63006/root/bin/thisroot.sh
-   * . /opt/geant4-11.2.2-install/bin/geant4.sh
+   * . /opt/geant4-11.3.0-install/bin/geant4.sh
 * Add alias to start the QtCreator (adjust the path!)
    * alias qt="/pathToQt/Qt/Tools/QtCreator/bin/qtcreator"
 * Add the following two lines:
    * export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:/usr/local/lib
    * export PATH=\$PATH:/usr/include
-* Only if you also installed Qt5 add the following line after adjusting the path for the Qt directory:
-   export LD_LIBRARY_PATH=/pathToQt/Qt/5.15.2/gcc_64/lib:\$LD_LIBRARY_PATH
 * Save changes and close the file editor
 
 ### Next steps
 
 * Open a new terminal (important!) and type qt to start QtCreator
-   * only in this way the environmental variables will be configured properly
+   * Do not make a menu shortcut to start QtCreator: in this way the environmental variables will not be configured properly!
 * Click "Open project..." and select meta.pro file in the ANTS3 source directory (ANTS3bundle/ants3bundle/meta.pro)
-* Click "Configure project" button
+* Click "Configure project" button and select "Release"
 * To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCreator window
