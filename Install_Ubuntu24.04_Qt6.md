@@ -72,9 +72,9 @@ sudo su
 * Check for the newest version numbers at https://root.cern/ and modify the line below
 * Note that at the moment of writing, ROOT binary files for version 34 (34.00, 34.02 and 34.06) were compiled without geometry support (GeomBuilder library is absent). It is recommended to use older versions, e.g. 6.32.10 until the problem is solved.
 
-export VERSION=6.32.02
+export VERSION=6.32.10
 
-export ROOTTGZ=root_v$VERSION.Linux-ubuntu24.04-x86_64-gcc13.2.tar.gz
+export ROOTTGZ=root_v$VERSION.Linux-ubuntu24.04-x86_64-gcc13.3.tar.gz
 
 wget https://root.cern.ch/download/$ROOTTGZ
 
@@ -134,7 +134,7 @@ rm -rf /opt/geant4-$VERSION
 * If still not done so, exit the sudo mode or start a new terminal
 * With a text editor open .bashrc file located in the home directory (it is invisible by default, use menu to enable showing hidden files) and scroll to the end of the file
 * Add the following two lines after adjusting the paths according to the root and geant4 versions:
-   * . /opt/root63006/root/bin/thisroot.sh
+   * . /opt/root6.32.10/bin/thisroot.sh
    * . /opt/geant4-11.3.0-install/bin/geant4.sh
 * Add alias to start the QtCreator (adjust the path!)
    * alias qt="/pathToQt/Qt/Tools/QtCreator/bin/qtcreator"
