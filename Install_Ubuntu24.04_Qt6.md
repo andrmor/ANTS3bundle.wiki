@@ -134,7 +134,7 @@ rm -rf /opt/geant4-$VERSION
 * If still not done so, exit the sudo mode or start a new terminal
 * With a text editor open .bashrc file located in the home directory (it is invisible by default, use menu to enable showing hidden files) and scroll to the end of the file
 * Add the following two lines after adjusting the paths according to the root and geant4 versions:
-   * . /opt/root6.32.10/bin/thisroot.sh
+   * . /opt/root6.32.10/root/bin/thisroot.sh
    * . /opt/geant4-11.3.0-install/bin/geant4.sh
 * Add alias to start the QtCreator (adjust the path!)
    * alias qt="/pathToQt/Qt/Tools/QtCreator/bin/qtcreator"
