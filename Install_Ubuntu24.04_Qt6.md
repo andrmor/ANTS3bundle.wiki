@@ -89,8 +89,7 @@ rm $ROOTTGZ
 
 ### Geant4
 
-* Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below. 
-Note that if you plan to use the standalone Geant4's Qt-based visualization (without Ants3), do not install 11.3.1 and 11.3.2 Geant4 versions, there seems to be a bug related to X11 system.
+* Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below.
 
 export VERSION=11.3.0
 
@@ -106,7 +105,7 @@ cd /opt/geant4-$VERSION-build
 
 * Modify the path to Qt ("pathToQt" in the line below)
 
-cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT_QT6=ON -DCMAKE_PREFIX_PATH=/pathToQt/Qt/6.8.0/gcc_64/lib/cmake -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
+cmake -DCMAKE_INSTALL_PREFIX=/opt/geant4-$VERSION-install -DGEANT4_USE_GDML=ON -DCMAKE_BUILD_TYPE=Release -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_QT=ON -DGEANT4_USE_QT_QT6=ON -DCMAKE_PREFIX_PATH=/pathToQt/Qt/6.8.0/gcc_64/lib/cmake -DGEANT4_BUILD_MULTITHREADED=OFF -DCMAKE_CXX_STANDARD=17 /opt/geant4-$VERSION
 
 * Modify the number in the line below to select the number of cores used during compilation:
 
