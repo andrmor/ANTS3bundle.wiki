@@ -89,8 +89,8 @@ rm $ROOTTGZ
 
 ### Geant4
 
-* Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below
-Note that if you plan to use standalone Geant4's Qt-based visualization (without Ants3), do not install 11.3.1 and 11.3.2 Geant4 versions, there seems to be a bug related to X11 system.
+* Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below. 
+Note that if you plan to use the standalone Geant4's Qt-based visualization (without Ants3), do not install 11.3.1 and 11.3.2 Geant4 versions, there seems to be a bug related to X11 system.
 
 export VERSION=11.3.0
 
