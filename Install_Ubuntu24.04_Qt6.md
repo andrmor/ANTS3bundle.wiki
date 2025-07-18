@@ -63,7 +63,8 @@ Download online installer: go to https://www.qt.io/download and select "Communit
       * Select the appropriate Qt version
       * Select "Desktop"
     * Unselect "Qt Design Studio" (one of the top level menus), it is not needed
-    * QtCreator and the compilation tools will be automatically selected
+    * Select QtCreator (top-level menu, note that "Debug symbols" and "Plugin developments" are not needed)
+    * Select CMake and Ninja in the "Build Tools" (currently inside "Qt" top level menu)
 
 ### CERN ROOT
 
@@ -89,6 +90,7 @@ rm $ROOTTGZ
 ### Geant4
 
 * Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below
+Note that if you plan to use standalone Geant4's Qt-based visualization (without Ants3), do not install 11.3.1 and 11.3.2 Geant4 versions, there seems to be a bug related to X11 system.
 
 export VERSION=11.3.0
 
