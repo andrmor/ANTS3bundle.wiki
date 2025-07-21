@@ -142,6 +142,8 @@ rm -rf /opt/geant4-$VERSION
 * Add the following two lines:
    * export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:/usr/local/lib
    * export PATH=\$PATH:/usr/include
+* If you also plan to use standalone Geant4, add the following line (adjust the path!):
+   * export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/pathToQt/Qt/6.9.0/gcc_64/lib
 * Save changes and close the file editor
 
 ### Next steps
