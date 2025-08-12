@@ -7,9 +7,11 @@
  
 ---
 
-# Installation of ants3 on Ubuntu 24.04 Mate
+# Installation of ants3 on Ubuntu Mate 24.04
 
 If you plan to set up a virtual machine, give it at least 50 Gb of disc space!
+
+Warning! When you look for the Ubuntu to download, pay attention to include "Mate"! Even exactly following these instruction with another Ubuntu desktop environment does not guarantee successful installation!
 
 It is recommended to set up your keyboard according to your true location (e.g. Portuguese), but set your location as UK (e.g. London), otherwise you will have to configure decimal separator to "." yourself!
 
