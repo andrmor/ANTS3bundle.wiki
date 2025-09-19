@@ -4,7 +4,7 @@ Ants3 gives access to [NCrystal](https://github.com/mctools/ncrystal) library wh
 
 NCrystal support in Ants3 is optional (not enabled by default). In order to enable it, the following steps have to be taken:
 
-## Installation of NCrystal library
+## Install NCrystal library
 
 * wget https://github.com/mctools/ncrystal/archive/refs/heads/main.tar.gz
 * tar xf main.tar.gz
@@ -19,23 +19,28 @@ NCrystal support in Ants3 is optional (not enabled by default). In order to enab
 
 ## Modify .bashrc file in home directory
 
-* add lines after modifying the pathToNCrystal:
+* add the following two lines after modifying the pathToNCrystal:
 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/pathToNCrystal/NCrystal/ncrystal/ncrystal-main/ncrystal_install/lib
+
 export PATH=$PATH:/pathToNCrystal/NCrystal/ncrystal/ncrystal-main/ncrystal_install/bin
 
 ## Enable NCrystal in Ants3
 
-* In g4ants3.pro file, uncomment the following line by removing the starting '#' character:
-CONFIG += ants3_NCrystal   # Requires installation of NCrystal
+* In g4ants3.pro and g4inspector.pro files, uncomment the following line by removing the starting '#' character:
 
-* Similarly, in g4inspector.pro file, uncomment the following line by removing the starting '#' character:
-CONFIG += ants3_NCrystal   # Requires installation of NCrystal
+CONFIG += ants3_NCrystal
 
 ## Recompile Ants3
 
 * In QtCreator, using the "Build" menu, start "Run qmake" and then "Rebuild" for the g4ants3 and g4inspector sub-projects (if in doubts, recompile the entire project)
 
+## use NCrystal in particle simulations
+
+To use NCrystal in a simulation, follw the following two steps:
+
+* Define at least one NCrystal material (Material window --> "Standard NCrystal material" composition option)
+* Activate NCrystal physcis (Particle simulation window --> Settings tab --> Additional model for neutrons --> NCrystal)
 
    
 
