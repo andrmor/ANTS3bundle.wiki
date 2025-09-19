@@ -35,12 +35,10 @@ CONFIG += ants3_NCrystal
 
 * In QtCreator, using the "Build" menu, start "Run qmake" and then "Rebuild" for the g4ants3 and g4inspector sub-projects (if in doubts, recompile the entire project)
 
-## use NCrystal in particle simulations
-
-To use NCrystal in a simulation, follw the following two steps:
+# Enabling NCrystal in a particle simulation
 
 * Define at least one NCrystal material (Material window --> "Standard NCrystal material" composition option)
-* Activate NCrystal physcis (Particle simulation window --> Settings tab --> Additional model for neutrons --> NCrystal)
+* Activate NCrystal physics (Particle simulation window --> Settings tab --> "Additional model for neutrons" box --> "NCrystal" option)
 
    
 
