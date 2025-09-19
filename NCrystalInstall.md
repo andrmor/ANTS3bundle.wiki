@@ -4,7 +4,7 @@ Ants3 gives access to [NCrystal](https://github.com/mctools/ncrystal) library wh
 
 NCrystal support in Ants3 is optional (not enabled by default). In order to enable it, the following steps have to be taken:
 
-## Installation of NCrystal
+## Installation of NCrystal library
 
 * wget https://github.com/mctools/ncrystal/archive/refs/heads/main.tar.gz
 * tar xf main.tar.gz
