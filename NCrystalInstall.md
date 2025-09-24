@@ -21,11 +21,11 @@ NCrystal support in Ants3 is optional (not enabled by default). In order to enab
 
 ## Modify .bashrc file in home directory
 
-* add the following two lines after modifying the pathToNCrystal:
+* add the following two lines:
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/pathToNCrystal/NCrystal/ncrystal-main/ncrystal_install/lib
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/NCrystal/ncrystal-main/ncrystal_install/lib
 
-export PATH=$PATH:/pathToNCrystal/NCrystal/ncrystal-main/ncrystal_install/bin
+export PATH=$PATH:$HOME/NCrystal/ncrystal-main/ncrystal_install/bin
 
 ## Enable NCrystal in Ants3
 
