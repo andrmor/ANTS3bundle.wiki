@@ -6,13 +6,15 @@ NCrystal support in Ants3 is optional (not enabled by default). In order to enab
 
 ## Install NCrystal library
 
+* mkdir $HOME/NCrystal
+* cd $HOME/NCrystal
 * wget https://github.com/mctools/ncrystal/archive/refs/heads/main.tar.gz
 * tar xf main.tar.gz
 * rm -f main.tar.gz
 
 * optionally, to speed up compilation using more cores: export CMAKE_BUILD_PARALLEL_LEVEL=12
 
-* cd $HOME/NCrystal/ncrystal/ncrystal-main
+* cd $HOME/NCrystal/ncrystal-main
 
 * cmake -S ./ncrystal_core -B ncrystal_build -DCMAKE_INSTALL_PREFIX=./ncrystal_install -DNCRYSTAL_ENABLE_DATA=EMBED
 * cmake --build ./ncrystal_build --target install --config Release
@@ -21,9 +23,9 @@ NCrystal support in Ants3 is optional (not enabled by default). In order to enab
 
 * add the following two lines after modifying the pathToNCrystal:
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/pathToNCrystal/NCrystal/ncrystal/ncrystal-main/ncrystal_install/lib
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/pathToNCrystal/NCrystal/ncrystal-main/ncrystal_install/lib
 
-export PATH=$PATH:/pathToNCrystal/NCrystal/ncrystal/ncrystal-main/ncrystal_install/bin
+export PATH=$PATH:/pathToNCrystal/NCrystal/ncrystal-main/ncrystal_install/bin
 
 ## Enable NCrystal in Ants3
 
