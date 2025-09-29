@@ -155,3 +155,7 @@ rm -rf /opt/geant4-$VERSION
 * Click "Open project..." and select meta.pro file in the ANTS3 source directory (ANTS3bundle/ants3bundle/meta.pro)
 * Click "Configure project" button and select "Release"
 * To begin the compilation (and start ANTS3 when it is done), click the green triangular button in the lower-left corner of the QtCreator window
+
+### Optional packages
+
+* NCrystal library for detailed simulation of neutron scattering: [instructions](https://github.com/andrmor/ANTS3bundle/wiki/NCrystalInstall)
