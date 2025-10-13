@@ -2,7 +2,7 @@
 # Test Ants3 using a pre-configured virtual machine
 
 * Install VirtualBox
-* Download virtual machine files (6.1 Gb) record and the disk from
+* Download virtual machine files (6.1 Gb) from
 
 https://drive.google.com/file/d/1jht0DqNydJlFR7uuSR9G9e1Jilpy-n9V/view?usp=sharing
 
