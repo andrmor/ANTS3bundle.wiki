@@ -1,9 +1,8 @@
 # Latest tested software versions
 
+* 3 August 2026 --> Ubuntu 24.04 Mate, Qt 6.11.0, CERN ROOT 6.32.10, Geant4 11.3.2
 * 21 April 2025 --> Ubuntu 24.04 Mate, Qt 6.9.0, CERN ROOT 6.32.10, Geant4 11.3.0
 * 22 February 2025 --> Ubuntu 24.04 Mate, Qt 6.8.2, CERN ROOT 6.32.10, Geant4 11.3.0
-* 21 October 2024 --> Ubuntu 24.04 Mate, Qt 6.8.0, CERN ROOT 6.32.04, Geant4 11.2.2
-* 27 June 2024 --> Ubuntu 24.04 Mate, Qt 6.6.3, Root 6.32.02 and Geant4 11.2.2
  
 ---
 
