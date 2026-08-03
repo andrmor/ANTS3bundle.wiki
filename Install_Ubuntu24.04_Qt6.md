@@ -71,9 +71,6 @@ Download online installer: go to https://www.qt.io/download and select "Communit
 
 sudo su
 
-* Check for the newest version numbers at https://root.cern/ and modify the line below
-* Note that at the moment of writing, ROOT binary files for versions from 34.00 and until 36.02 were compiled without geometry support (GeomBuilder library is absent). It is recommended to use older versions, e.g. 6.32.10 until the problem is solved. The ROOT team has already responded that starting from the next version, the library will be back. We are waiting for the 36.04 release to confirm.
-
 export VERSION=6.32.10
 
 export ROOTTGZ=root_v$VERSION.Linux-ubuntu24.04-x86_64-gcc13.3.tar.gz
