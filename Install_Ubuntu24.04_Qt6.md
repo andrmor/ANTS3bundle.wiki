@@ -89,7 +89,7 @@ rm $ROOTTGZ
 
 * Check for the newest version numbers at https://geant4.web.cern.ch/ and modify the line below.
 
-export VERSION=11.3.0
+export VERSION=11.3.2
 
 wget https://github.com/Geant4/geant4/archive/v$VERSION.tar.gz
 
