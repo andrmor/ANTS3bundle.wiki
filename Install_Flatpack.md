@@ -83,3 +83,7 @@ The Ants3 window will appear on your Windows desktop.
 If WSL is already installed, wsl --install may only list available distributions. In that case users can run wsl --install -d Ubuntu.
 
 Flatpak may need a WSL restart after installation. If flatpak run fails, running wsl --shutdown in PowerShell and reopening Ubuntu usually fixes it.
+
+---
+
+Flatpack package of Ants3 is developed an maintained by Francisco Neves (University of Coimbra / LIP-Coimbra)
