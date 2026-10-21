@@ -48,11 +48,11 @@ flatpak run org.lip.ANTS3
 
 To use JSROOT, do the following in Ants3:
 
-1. Open **MainWindow**
-2. Click the **Global** button
-3. Go to the **Servers** tab
-4. Important! Clear the **JSROOT** text field (otherwise JSROOT will try to update, resulting in a block)
-5. Start the server
+1. IN GUI, open MainWindow
+2. Click the Global button
+3. Go to the Servers tab
+4. Important! Clear the JSROOT text field, otherwise JSROOT will try to update, resulting in a block.
+5. Start the server (ckick on the checkbox)
 
 ## Installation on Windows (via WSL)
 
