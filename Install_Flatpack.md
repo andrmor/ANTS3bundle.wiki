@@ -3,6 +3,9 @@
 > [!NOTE]
 > **Experimental feature:** Ants3 is now available as a Flatpak package, making installation quick and simple.
 
+> [!NOTE]
+> **Version note:** The Flatpak package may not always include the latest Ants3 release. For the newest features and fixes, build Ants3 from source.
+
 Flatpak is a universal packaging format for Linux that bundles an application with its dependencies, so it installs and runs the same way on any distribution.
 
 On Windows, Flatpak applications with a graphical interface, such as Ants3, can be run using the Windows Subsystem for Linux (more specifically, WSL 2 with WSLg).
