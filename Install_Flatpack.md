@@ -86,4 +86,4 @@ Flatpak may need a WSL restart after installation. If flatpak run fails, running
 
 ---
 
-Flatpack package of Ants3 is developed an maintained by Francisco Neves (University of Coimbra / LIP-Coimbra)
+Flatpack package of Ants3 is developed and maintained by Francisco Neves (University of Coimbra / LIP-Coimbra)
