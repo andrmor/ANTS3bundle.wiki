@@ -24,6 +24,7 @@ sudo apt install flatpak
 flatpak install flathub org.kde.Platform//''6.9 org.kde.Sdk//6.9''
 flatpak install flathub io.qt.qtwebengine.BaseApp//6.9
 ```
+Note that only Step 1 should be conducted as a superuser (sudo)!
 
 ### 3. Download the Ants3 package
 
@@ -50,7 +51,7 @@ To use JSROOT, do the following in Ants3:
 1. Open **MainWindow**
 2. Click the **Global** button
 3. Go to the **Servers** tab
-4. Clear the **JSROOT** text field
+4. Important! Clear the **JSROOT** text field (otherwise JSROOT will try to update, resulting in a block)
 5. Start the server
 
 ## Installation on Windows (via WSL)
