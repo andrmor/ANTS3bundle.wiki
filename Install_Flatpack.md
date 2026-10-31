@@ -18,41 +18,46 @@ On Windows, Flatpak applications with a graphical interface, such as Ants3, can 
 sudo apt install flatpak
 ```
 
-### 2. Install dependencies
+Note that only Step 1 should be conducted as a superuser (no "sudo" and not running "sudo su" for the following steps!)
+
+### 2. Enable the Flathub repository for Flatpak
+
+```bash
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+
+### 3. Install dependencies
 
 ```bash
 flatpak install flathub org.kde.Platform//''6.9 org.kde.Sdk//6.9''
 flatpak install flathub io.qt.qtwebengine.BaseApp//6.9
 ```
-Note that only Step 1 should be conducted as a superuser (sudo)!
+### 4. Download the Ants3 package
 
-### 3. Download the Ants3 package
+Download the Flatpak file: [ANTS3-dev-2.1.0.flatpak](https://drive.google.com/file/d/1PPg0WtR22axQkqJu4eIi4AxJqeiA1_v-/view?usp=drive_link) (~1.7 Gb)
 
-Download the Flatpak file: [ANTS3-dev-all.flatpak](https://drive.google.com/file/d/1TRejF3uJY4xenaELi_lFaE-0EX07_8_j/view?usp=sharing) (~1.7 Gb)
-
-### 4. Install Ants3
+### 5. Install Ants3
 
 Run this from the folder containing the downloaded file:
 
 ```bash
-flatpak install --user ./ANTS3-dev-all.flatpak
+flatpak install --user ./ANTS3-dev-2.1.0.flatpak
 ```
 
-### 5. Run Ants3
+### 6. Run Ants3
 
 ```bash
 flatpak run org.lip.ANTS3
 ```
 
-### Using JSROOT
+### If you plan to use JSROOT for high-quality visualisation of the geometry
 
-To use JSROOT, do the following in Ants3:
+After starting Ants3, do the following:
 
-1. IN GUI, open MainWindow
-2. Click the Global button
-3. Go to the Servers tab
-4. Important! Clear the JSROOT text field, otherwise JSROOT will try to update, resulting in a block.
-5. Start the server (ckick on the checkbox)
+1. On the MainWindow, click the "Global" button (close to the center of the window)
+3. Go to the "Servers" tab
+4. Clear the "JSROOT" text field (otherwise JSROOT will try to auto-update, resulting in a block)
+5. Start the server by clicking on the "Run ROOT HTTP server" checkbox
 
 ## Installation on Windows (via WSL)
 
