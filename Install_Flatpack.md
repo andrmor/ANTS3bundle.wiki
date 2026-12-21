@@ -34,14 +34,14 @@ flatpak install flathub io.qt.qtwebengine.BaseApp//6.9
 ```
 ### 4. Download the Ants3 package
 
-Download the Flatpak file: [ANTS3-dev-2.1.0.flatpak](https://drive.google.com/file/d/1PPg0WtR22axQkqJu4eIi4AxJqeiA1_v-/view?usp=drive_link) (~1.7 Gb)
+Download the Flatpak file: [ANTS3-dev-2.1.0.flatpak](https://drive.google.com/file/d/14f-6fgW8Hsk3GgwiOv5e5uPUMzGUNMrW/view?usp=sharing) (~1.8 Gb)
 
 ### 5. Install Ants3
 
 Run this from the folder containing the downloaded file:
 
 ```bash
-flatpak install --user ./ANTS3-dev-2.1.0.flatpak
+flatpak install --user ./ANTS3-dev-2.1.1.flatpak
 ```
 
 ### 6. Run Ants3
